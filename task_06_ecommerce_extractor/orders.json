@@ -1,0 +1,49 @@
+{
+    "orders": [
+        {
+            "order_id": 10001,
+            "customer": "John Smith",
+            "email": "john@gmail.com",
+            "phone": "+380501234567",
+            "product": "Laptop",
+            "price": 35000,
+            "discount": 10
+        },
+        {
+            "order_id": 10002,
+            "customer": "Mike Johnson",
+            "email": "mike@example.com",
+            "phone": "0671234567",
+            "product": "Smartphone",
+            "price": 18000,
+            "discount": 5
+        },
+        {
+            "order_id": 10003,
+            "customer": "Alice Brown",
+            "email": "alice@gmail.com",
+            "phone": "0509876543",
+            "product": "Monitor",
+            "price": 12000,
+            "discount": 15
+        }
+    ],
+    "summary": {
+        "order_count": 3,
+        "most_expensive_order": {
+            "order_id": 10001,
+            "customer": "John Smith",
+            "email": "john@gmail.com",
+            "phone": "+380501234567",
+            "product": "Laptop",
+            "price": 35000,
+            "discount": 10
+        },
+        "average_price_uah": 21666.67,
+        "total_discount_uah": 6200.0,
+        "gmail_customers": [
+            "John Smith",
+            "Alice Brown"
+        ]
+    }
+}
