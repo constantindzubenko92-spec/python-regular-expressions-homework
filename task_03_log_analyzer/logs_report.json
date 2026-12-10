@@ -1,0 +1,122 @@
+{
+    "entries": [
+        {
+            "date": "2026-12-03",
+            "time": "08:15:23",
+            "level": "INFO",
+            "message": "User admin logged in from 192.168.1.10"
+        },
+        {
+            "date": "2026-12-03",
+            "time": "08:16:01",
+            "level": "ERROR",
+            "message": "Database connection failed"
+        },
+        {
+            "date": "2026-12-03",
+            "time": "08:17:45",
+            "level": "WARNING",
+            "message": "Disk space is low"
+        },
+        {
+            "date": "2026-12-03",
+            "time": "08:18:10",
+            "level": "INFO",
+            "message": "User john logged in from 10.0.0.5"
+        },
+        {
+            "date": "2026-12-03",
+            "time": "08:19:33",
+            "level": "CRITICAL",
+            "message": "Server is unavailable"
+        },
+        {
+            "date": "2026-12-03",
+            "time": "08:20:15",
+            "level": "ERROR",
+            "message": "API request failed"
+        },
+        {
+            "date": "2026-12-03",
+            "time": "08:21:10",
+            "level": "DEBUG",
+            "message": "Cache was cleared"
+        }
+    ],
+    "ip_addresses": [
+        "192.168.1.10",
+        "10.0.0.5"
+    ],
+    "level_counts": {
+        "INFO": 2,
+        "ERROR": 2,
+        "WARNING": 1,
+        "CRITICAL": 1,
+        "DEBUG": 1
+    },
+    "errors_and_critical": [
+        {
+            "date": "2026-12-03",
+            "time": "08:16:01",
+            "level": "ERROR",
+            "message": "Database connection failed"
+        },
+        {
+            "date": "2026-12-03",
+            "time": "08:19:33",
+            "level": "CRITICAL",
+            "message": "Server is unavailable"
+        },
+        {
+            "date": "2026-12-03",
+            "time": "08:20:15",
+            "level": "ERROR",
+            "message": "API request failed"
+        }
+    ],
+    "selected_date": "2026-12-03",
+    "entries_for_date": [
+        {
+            "date": "2026-12-03",
+            "time": "08:15:23",
+            "level": "INFO",
+            "message": "User admin logged in from 192.168.1.10"
+        },
+        {
+            "date": "2026-12-03",
+            "time": "08:16:01",
+            "level": "ERROR",
+            "message": "Database connection failed"
+        },
+        {
+            "date": "2026-12-03",
+            "time": "08:17:45",
+            "level": "WARNING",
+            "message": "Disk space is low"
+        },
+        {
+            "date": "2026-12-03",
+            "time": "08:18:10",
+            "level": "INFO",
+            "message": "User john logged in from 10.0.0.5"
+        },
+        {
+            "date": "2026-12-03",
+            "time": "08:19:33",
+            "level": "CRITICAL",
+            "message": "Server is unavailable"
+        },
+        {
+            "date": "2026-12-03",
+            "time": "08:20:15",
+            "level": "ERROR",
+            "message": "API request failed"
+        },
+        {
+            "date": "2026-12-03",
+            "time": "08:21:10",
+            "level": "DEBUG",
+            "message": "Cache was cleared"
+        }
+    ]
+}
